@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Zoo>
+<bur>    
+	<bur>Glas</bur>
+	<bur>Glas med vand og udendørs</bur>
+	<bur>Udendørs</bur>
+	<bur>Udendørs med gitter</bur>
+	<bur>Udendørs med adgang for besøgende</bur>	
+</bur>
+<bygning> 
+	<navn>Indgang</navn>
+	<bur>Glas</bur>
+</bygning>	
+<bygning> 
+	<navn>Polar</navn>
+	<bur>Glas med vand og udendørs</bur>
+	<dyr>Isbjørn</dyr>
+</bygning>
+<bygning> 
+	<navn>Krybdyr</navn>
+	<bur>Glas</bur>
+	<dyr>Slanger</dyr>
+	<dyr>Edderkopper</dyr>
+	<dyr>Ørkenrotte</dyr>
+</bygning>	
+<bygning> 
+	<navn>Savannen</navn>
+	<bur>Udendørs</bur>
+	<bur>Udendørs med gitter</bur>
+	<dyr>Giraffer</dyr>
+	<dyr>Løver</dyr>
+</bygning>
+<bygning> 
+	<navn>Bondegård</navn>
+	<bur>Udendørs med adgang for besøgende</bur>
+	<bur>Udendørs med gitter</bur>
+	<dyr>Geder</dyr>
+	<dyr>Grise</dyr>
+	<dyr>Ponyer</dyr>
+</bygning>	
+<bygning> 
+	<navn>Udgang</navn>
+	<bur>Glas</bur>
+</bygning>	
+</Zoo>
+
+
+
+	
